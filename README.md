@@ -44,7 +44,7 @@ Whether you're learning K-Maps for the first time or preparing for digital elect
 
 Explore the application:
 
-https://kmap-master.vercel.app/
+https://github.com/rohitskumar-rsk/kmap-master/releases/
 
 ## Technology
 
